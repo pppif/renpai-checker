@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="連敗傾向を可視化し、強制クールダウンを発動させる自己管理ツール">
+  <title>連敗チェッカー</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- タイトル -->
+    <h1 id="title">連敗チェッカー</h1>
+
+    <!-- 現在の連敗数（大表示） -->
+    <div id="lose-streak-display">
+      <span id="lose-streak-label">現在の連敗</span>
+      <span id="lose-streak-value">0</span>
+    </div>
+
+    <!-- 勝ち・負けボタン -->
+    <div id="match-buttons">
+      <button id="btn-win" type="button">勝ち</button>
+      <button id="btn-lose" type="button">負け</button>
+    </div>
+
+    <!-- ステータス表示 -->
+    <div id="stats">
+      <div class="stat-row">
+        <span class="stat-label">現在の連勝</span>
+        <span id="win-streak-value" class="stat-value">0</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">最大連敗</span>
+        <span id="max-lose-streak-value" class="stat-value">0</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">総試合</span>
+        <span id="total-games-value" class="stat-value">0</span>
+      </div>
+      <div class="stat-row">
+        <span class="stat-label">勝率</span>
+        <span id="win-rate-value" class="stat-value">0%</span>
+      </div>
+    </div>
+
+    <!-- 赤画面モード：ランクマやめた？ボタン -->
+    <div id="red-mode-area" class="hidden">
+      <button id="btn-quit" type="button">ランクマやめた？</button>
+    </div>
+
+    <!-- クールダウン表示 -->
+    <div id="cooldown-area" class="hidden">
+      <p id="cooldown-label">クールダウン中</p>
+      <p id="cooldown-timer">05:00</p>
+    </div>
+
+    <!-- リセットボタン -->
+    <div id="reset-area">
+      <button id="btn-reset" type="button">リセット</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
